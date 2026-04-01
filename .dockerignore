@@ -1,0 +1,9 @@
+# .dockerignore — 构建镜像时排除的文件
+
+config.py       # 含明文密码，不打包进镜像
+.env            # 本地环境变量，不打包进镜像
+venv/           # 虚拟环境，容器内重新安装
+__pycache__/    # Python 字节码缓存
+*.pyc
+*.log           # 日志文件
+.DS_Store
